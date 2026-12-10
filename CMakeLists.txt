@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+project(studio_cpp17_module04 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_executable(m04_01_vector 04_stl/01_vector.cpp)
+add_executable(m04_02_array 04_stl/02_array.cpp)
+add_executable(m04_03_string 04_stl/03_string.cpp)
+add_executable(m04_04_iteration 04_stl/04_iteration.cpp)
+add_executable(m04_05_invalidation 04_stl/05_invalidation.cpp)
+add_executable(m04_06_search 04_stl/06_search.cpp)
+add_executable(m04_07_sort 04_stl/07_sort.cpp)
+add_executable(m04_08_remove 04_stl/08_remove.cpp)
+add_executable(m04_09_maps 04_stl/09_maps.cpp)
+add_executable(m04_10_sets 04_stl/10_sets.cpp)
+add_executable(m04_11_queue_stack 04_stl/11_queue_stack.cpp)
